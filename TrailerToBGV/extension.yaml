@@ -1,0 +1,8 @@
+﻿Id: TrailerToBG_876d2f62-e255-4012-9bbc-59fd490781fb
+Name: TrailerToBG
+Author: Skeed
+Version: 0.1.0
+Description: Find metadata microtrailer and places it in Background Changer Folder and JSON
+Module: TrailerToBG.dll
+Type: GenericPlugin
+Icon: icon.png
